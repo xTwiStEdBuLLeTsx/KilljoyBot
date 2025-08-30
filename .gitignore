@@ -1,0 +1,20 @@
+# Ignore Visual Studio files
+.vs/
+*.sln
+*.vsidx
+*.csproj
+*.njsproj
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+bin/
+obj/
+.env
+app.js
+index2.js
+
+# Node stuff
+node_modules/
+npm-debug.log
+package-lock.json
