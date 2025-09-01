@@ -1,7 +1,16 @@
+// Keep-alive web server for Render
+const express = require("express");
+const app = express();
+
+app.get("/", (req, res) => res.send("Killjoy bot is running!"));
+
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+    console.log(`? Keep-alive server listening on port ${PORT}`);
+});
 require("dotenv").config();
 const { Client, GatewayIntentBits } = require("discord.js");
 
-// Create client with intents
 const client = new Client({
     intents: [
         GatewayIntentBits.Guilds,
@@ -16,11 +25,9 @@ client.once("ready", () => {
 
 client.on("messageCreate", (message) => {
     if (message.author.bot) return;
-
     if (message.content === "!ping") {
         message.reply("Stop PINGING me! ??");
     }
 });
 
-// Login with token from .env file
 client.login(process.env.DISCORD_TOKEN);

@@ -14,7 +14,7 @@
   "keywords": [],
   "license": "ISC",
   "dependencies": {
-    "discord.js": "^14.22.1",
-    "dotenv": "^17.2.1"
+    "discord.js": "^14.15.3",
+    "express": "^4.18.2",
+    "dotenv": "^16.4.5"
   }
-}
